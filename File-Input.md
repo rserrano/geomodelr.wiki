@@ -45,4 +45,6 @@ type: "GeologyCollection",
 
 Every feature with type FeatureCollection is a valid GeoJSON file with a set of features as described in [geojson.org](http://geojson.org/).
 
+If the geology type is map, someone should be able to use it directly as a geological map in a GIS program.
+
 
