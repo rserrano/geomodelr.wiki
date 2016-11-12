@@ -26,11 +26,6 @@ type: "GeologyCollection",
                 sample: [dx, dy],
                 heights: [[1,2],[3,...]],
             } | transformation: {
-                type: "topography",
-                initial_position: [x0, y0, z0],
-                grid: [nx, ny],
-                heights: [1,2,3,],
-            } | transformation: {
                 type: "plane",
                 normal: [nx, ny, nz],
                 line: [[x0, y0, z0], [x1, y1, z1]],
